@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\xampp\\\\mysql\\\\bin\\\\mysql.exe\" -u root -e \"SELECT id_usuario, usuario, nombre, tipo_usuario, estado FROM tutorial_sistema_ventas.usuario;\" 2>&1)"
+    ]
+  }
+}
